@@ -1,0 +1,9 @@
+{
+  "name": "MAYRA AI",
+  "short_name": "MAYRA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101326",
+  "theme_color": "#101326",
+  "description": "বাংলা ভয়েস ও চ্যাট সহকারী"
+}
